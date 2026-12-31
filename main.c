@@ -15,7 +15,7 @@ size_t rng(size_t n) {
 int main() {
 
     char l[] = "Hello World!\n";
-
+    
     shuffle(l, strlen(l), rng);
 
     puts(l);

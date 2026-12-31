@@ -1,14 +1,6 @@
 #include "shuffle.h"
 
-#include <stdlib.h>
-#include <stddef.h>
-#include <stdio.h>
-#include <string.h>
-#include <time.h>
-
 int shuffle(char *buffer, size_t buffer_size, size_t (*random_function)(size_t)) {
-    srand(time(NULL));
-    
     if (buffer_size < 2) {
         return 0;
     }
